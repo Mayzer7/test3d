@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Адаптивный просмотр 3D модели glTF</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f0f0;
+      box-sizing: border-box;
+    }
+    model-viewer {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      aspect-ratio: 3 / 2; 
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <model-viewer src="Зd.gltf" alt="3D модель" auto-rotate camera-controls background-color="#fff"></model-viewer>
+</body>
+</html>
